@@ -2,7 +2,7 @@
 
 You may need to prefix `docker` with `sudo` if you don't have admin rights to use docker.
 
-1. Install Docker
+1. [Install Docker](https://www.docker.com/products/overview#/install_the_platform)
 
 2. `cat Dockerfile-cipetpet | sudo docker build -rm --no-cache -t cipetpet -`
     
