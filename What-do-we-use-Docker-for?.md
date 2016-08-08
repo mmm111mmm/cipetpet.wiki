@@ -26,10 +26,8 @@ A container is server running within a server, completely contained from its hos
 
 We create a container that has everything we need, i.e. Scala, Java, Jetty.
 
-Then on every push to github, we will create this container and run our Scala app in it.
+Then on every push to github, we will create this container. And we will run our Scala app in it.
 
 ### How do we communicate with this container?
 
-We will expose a port on this container--the port that the Scala webapp is listening on.
-
-So then when our server, our host server, receives a HTTP request at port 8912 for example, it will forward it to the container, and relay the response to the requester.
+We will tell Docker to forward a certain port coming to the server, 8912, to a port on the container, 8901, the port on which Scala is listening.
