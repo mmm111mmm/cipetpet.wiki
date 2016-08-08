@@ -14,7 +14,7 @@ If we deploy it to a server--my server, your server etc--we have some problems:
 
 The solution to the above problems is to use a system that creates containers. (Docker in our case)
 
-A container is server running within a server, completely contained from its host. So
+*A container is a server running within a server*, completely contained from its host. So
 
 1. Since it's separate from the host, we can install whatever packages we want
 2. Since it's separate from the host, it won't interfere with the host
