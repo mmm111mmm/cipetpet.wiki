@@ -15,8 +15,3 @@ I will do it on my server.
 A github web hook will tell my server to create a the container, pull the latest cipetpet repo, and run our webapp on it.
 
 There will soon be a `Dockerfile` in the repo, which details the steps to create the container and run our webapp on it.
-
-### How can I create this container on my own system?
-
-1. Install Docker
-2. TBC.
