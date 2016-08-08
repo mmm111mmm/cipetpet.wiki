@@ -2,11 +2,11 @@
 
 We create a container that has everything we need, i.e. Scala, Java, Jetty.
 
-Then on every push to github, we will create this container. And we will run our Scala app in it.
+Then on every push to github, we create this container. And we run our Scala app in it.
 
 ### How do we communicate with this container?
 
-We will tell Docker to forward a certain port coming to the server, 8912, to a port on the container, 8901, the port on which Scala is listening.
+We tell Docker to forward a certain port coming to the server, 8912, to a port on the container, 8901, the port on which Scala is listening.
 
 ### How do we create the container?
 
