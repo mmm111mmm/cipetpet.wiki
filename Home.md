@@ -1,1 +1,1 @@
-Welcome to the cipetpet wiki!
+Look at the pages sidebar, innit.
